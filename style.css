@@ -1,0 +1,96 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: #f5f5dc;
+    direction: rtl;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #000;
+}
+
+.logo {
+    width: 120px;
+}
+
+nav a {
+    color: #f5f5dc;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero-img {
+    width: 80%;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px;
+}
+
+h1, h2 {
+    color: gold;
+}
+
+/* PRODUCTS */
+.product {
+    background-color: #111;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-left: 4px solid gold;
+}
+
+.product img {
+    width: 200px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #222;
+    border: none;
+    color: #f5f5dc;
+}
+
+button {
+    background-color: gold;
+    border: none;
+    padding: 10px 25px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d4af37;
+}
+
+/* FOOTER */
+footer {
+    background-color: #000;
+    text-align: center;
+    padding: 15px;
+    color: #aaa;
+}
